@@ -1,10 +1,19 @@
 # LOFTER Helper Plus
-
-[![安装](https://img.shields.io/badge/安装-LOFTER%20Helper%20Plus-ff8200?style=for-the-badge&logo=greasyfork&logoColor=white)](https://greasyfork.org/zh-CN/scripts/597927-lofter-helper-plus)
-[![版本](https://img.shields.io/greasyfork/v/597927?label=版本&logo=greasyfork&logoColor=white&labelColor=670000&color=blue)](https://greasyfork.org/zh-CN/scripts/597927-lofter-helper-plus)
-[![安装量](https://img.shields.io/greasyfork/dt/597927?label=安装量&logo=greasyfork&logoColor=white&labelColor=670000&color=orange)](https://greasyfork.org/zh-CN/scripts/597927-lofter-helper-plus)
-
 > LOFTER 一键导出合集/单篇。支持 TXT/Markdown/HTML、日期筛选、API/页面解析切换、暂停/继续/取消、并发抓取、合集识别、关键词筛选、图片下载。
+
+[![GreasyFork 一键安装](https://img.shields.io/badge/%E5%AE%89%E8%A3%85-GreasyFork%20%E4%B8%80%E9%94%AE-ff8200?style=for-the-badge&logo=greasyfork&logoColor=white)](https://greasyfork.org/zh-CN/scripts/597927-lofter-helper-plus)
+[![GitHub 安装](https://img.shields.io/badge/%E5%AE%89%E8%A3%85-GitHub%20%E7%9B%B4%E9%93%BE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HloYemi/LOFTER-Helper-Plus/raw/main/LOFTER-Helper-Plus.user.js)
+[![版本](https://img.shields.io/greasyfork/v/597927?label=%E7%89%88%E6%9C%AC&logo=greasyfork&logoColor=white&labelColor=670000&color=blue)](https://greasyfork.org/zh-CN/scripts/597927-lofter-helper-plus)
+[![安装量](https://img.shields.io/greasyfork/dt/597927?label=%E5%AE%89%E8%A3%85%E9%87%8F&logo=greasyfork&logoColor=white&labelColor=670000&color=orange)](https://greasyfork.org/zh-CN/scripts/597927-lofter-helper-plus)
+
+### 前置：安装脚本扩展
+
+| 扩展 | 适用浏览器 | 获取地址 |
+| --- | --- | --- |
+| Tampermonkey（油猴） | Chrome / Edge / Firefox / Safari | [Chrome 应用商店](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) ・ [官网](https://www.tampermonkey.net/) |
+| Violentmonkey（火猴） | Chrome / Edge / Firefox | [官网](https://violentmonkey.github.io/) |
+| Userscripts | Chrome / Edge / Firefox / Safari | [官网](https://userscripts-mirror.org/) |
+
 ---
 
 
