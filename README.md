@@ -30,6 +30,7 @@
   <img width="646" height="843" alt="屏幕截图(535)" src="https://github.com/user-attachments/assets/a9b6f4ff-99c4-4998-a326-c79da1232543" />
 - **可拖动悬浮球（FAB）**：收纳了设置、暂停、取消按钮，位置可自由拖动并记忆。
 <img width="297" height="511" alt="屏幕截图(537)" src="https://github.com/user-attachments/assets/5e3bc366-ddef-4541-a45d-ef2d708b9f9d" />
+
 - **隐藏悬浮球**：如果觉得悬浮球碍眼，可以在设置中勾选隐藏。长按导出按钮即可随时重新呼出。
 - **内置运行日志**：在设置面板底部，可以查看最近 5 条的任务执行记录。
 - 导出过程中，随时可以**暂停/继续**，或者**中止任务**，避免误操作导致卡死或下载不需要的内容。
