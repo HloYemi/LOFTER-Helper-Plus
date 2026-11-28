@@ -1,17 +1,19 @@
 # LOFTER Helper Plus
+## 📖 简介
+> **LOFTER Helper Plus** 是一个 Tampermonkey 用户脚本，基于 [Lumiarna](https://greasyfork.org/zh-CN/scripts/568674) 的 **LOFTER Helper** 修改而来，用于一键导出 LOFTER 上的合集或单篇文章。
+> 完全重写UI、API等
+---
+# LOFTER Helper Plus
 
-> 基于 [Lumiarna](https://greasyfork.org/zh-CN/scripts/568674) 的 **LOFTER Helper** 修改而来。
-> 增强批量导出、标签搜索、暂停/取消、并发下载等能力。
-> 使用需要登录。
+[![安装](https://img.shields.io/badge/安装-LOFTER%20Helper%20Plus-ff8200?style=for-the-badge&logo=greasyfork&logoColor=white)](https://greasyfork.org/zh-CN/scripts/597927-lofter-helper-plus)
+[![版本](https://img.shields.io/greasyfork/v/597927?label=版本&logo=greasyfork&logoColor=white&labelColor=670000&color=blue)](https://greasyfork.org/zh-CN/scripts/597927-lofter-helper-plus)
+[![安装量](https://img.shields.io/greasyfork/dt/597927?label=安装量&logo=greasyfork&logoColor=white&labelColor=670000&color=orange)](https://greasyfork.org/zh-CN/scripts/597927-lofter-helper-plus)
+
+> LOFTER 一键导出合集/单篇。支持 TXT/Markdown/HTML、日期筛选、API/页面解析切换、暂停/继续/取消、并发抓取、合集识别、关键词筛选、图片下载。
 ---
 
-## 📖 简介
-
-**LOFTER Helper Plus** 是一个 Tampermonkey 用户脚本，用于一键导出 LOFTER 上的合集或单篇文章。
 
 主要功能：
-
----
 
 ### 📖 LOFTER Helper Plus 主要功能介绍
 
